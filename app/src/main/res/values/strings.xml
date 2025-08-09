@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MyWishListAppWithBoxDatabase</string>
+    <string name="update_item">Update Item</string>
+    <string name="add_item">Add Item</string>
+    <string name="wish_title_label">Wish Title</string>
+    <string name="wish_description_label">Wish Description</string>
+</resources>
